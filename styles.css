@@ -1,0 +1,38 @@
+
+.custom-icon {
+    font-size: 14px;
+    color: #8A8F98; /* gris exacto */
+    transition: all 0.2s ease;
+}
+
+/* activo (azul exacto de la imagen) */
+.nav-link.active .custom-icon {
+    color: #2962FF;
+}
+
+/* tamaños finos */
+.fa-th {
+    font-size: 20px;
+}
+
+.small-square {
+    font-size: 20px;
+}
+
+/* quitar fondo default bootstrap */
+.nav-pills .nav-link {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+/* quitar azul de fondo al active */
+.nav-pills .nav-link.active {
+    background: transparent !important;
+}
+
+.grid-img {
+    width: 97%;
+    aspect-ratio: 1 / 1;   /* hace todas cuadradas */
+    object-fit: cover;     /* recorta sin deformar */
+}
